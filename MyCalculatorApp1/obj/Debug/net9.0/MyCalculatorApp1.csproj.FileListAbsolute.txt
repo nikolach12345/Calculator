@@ -1,0 +1,14 @@
+C:\Users\USER\MyCalculatorApp1\obj\Debug\net9.0\MyCalculatorApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\MyCalculatorApp1\obj\Debug\net9.0\MyCalculatorApp1.AssemblyInfoInputs.cache
+C:\Users\USER\MyCalculatorApp1\obj\Debug\net9.0\MyCalculatorApp1.AssemblyInfo.cs
+C:\Users\USER\MyCalculatorApp1\obj\Debug\net9.0\MyCalculatorApp1.csproj.CoreCompileInputs.cache
+C:\Users\USER\MyCalculatorApp1\bin\Debug\net9.0\MyCalculatorApp1.exe
+C:\Users\USER\MyCalculatorApp1\bin\Debug\net9.0\MyCalculatorApp1.deps.json
+C:\Users\USER\MyCalculatorApp1\bin\Debug\net9.0\MyCalculatorApp1.runtimeconfig.json
+C:\Users\USER\MyCalculatorApp1\bin\Debug\net9.0\MyCalculatorApp1.dll
+C:\Users\USER\MyCalculatorApp1\bin\Debug\net9.0\MyCalculatorApp1.pdb
+C:\Users\USER\MyCalculatorApp1\obj\Debug\net9.0\MyCalculatorApp1.dll
+C:\Users\USER\MyCalculatorApp1\obj\Debug\net9.0\refint\MyCalculatorApp1.dll
+C:\Users\USER\MyCalculatorApp1\obj\Debug\net9.0\MyCalculatorApp1.pdb
+C:\Users\USER\MyCalculatorApp1\obj\Debug\net9.0\MyCalculatorApp1.genruntimeconfig.cache
+C:\Users\USER\MyCalculatorApp1\obj\Debug\net9.0\ref\MyCalculatorApp1.dll
